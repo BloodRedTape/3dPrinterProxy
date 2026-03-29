@@ -19,3 +19,9 @@
 [submodule "libs/beauty"]
 	path = libs/beauty
 	url = https://github.com/BloodRedTape/beauty
+[submodule "libs/mqtt5"]
+	path = libs/mqtt5
+	url = https://github.com/boostorg/mqtt5
+[submodule "libs/async_mqtt"]
+	path = libs/async_mqtt
+	url = https://github.com/redboltz/async_mqtt.git

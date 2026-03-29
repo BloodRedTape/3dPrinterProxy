@@ -1,7 +1,6 @@
 #pragma once
 
 #include "pch/beauty.hpp"
-#include "printers/shui/printer.hpp"
 #include "interfaces/octo_print.hpp"
 #include "core/async.hpp"
 #include <bsl/enum.hpp>

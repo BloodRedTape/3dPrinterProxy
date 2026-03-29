@@ -1,5 +1,6 @@
 #include "printer.hpp"
 #include <bsl/log.hpp>
+#include "printer.hpp"
 
 DEFINE_LOG_CATEGORY(Printer);
 
@@ -57,3 +58,4 @@ void Printer::ReleaseMotorsAsync(GCodeCallback callback){
 void Printer::CancelPrintAsync(GCodeCallback callback){
 	callback(GCodeResult::Unsupported);
 }
+

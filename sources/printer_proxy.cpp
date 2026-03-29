@@ -1,5 +1,6 @@
 #include "printer_proxy.hpp"
 #include "printers/shui/printer.hpp"
+#include "printers/bambu/printer.hpp"
 #include "pch/std.hpp"
 #include <bsl/log.hpp>
 #include <bsl/file.hpp>
@@ -38,6 +39,15 @@ PrinterProxy::PrinterProxy(){
 		m_Printers.emplace(id, printer);
 
 		m_Interfaces.push_back(std::make_unique<OctoPrintInterface>(printer, 2229));
+	}
+
+	{
+		auto id = "a1m_1";
+		auto printer = std::make_shared<BambuPrinter>("192.168.1.35", 40627677, "0309DA561100886");
+
+		m_Printers.emplace(id, printer);
+
+		m_Interfaces.push_back(std::make_unique<OctoPrintInterface>(printer, 2230));
 	}
 	beauty::ws_handler handler;	
 	handler.on_connect = std::bind(&PrinterProxy::WsOnConnect, this, std::placeholders::_1);
